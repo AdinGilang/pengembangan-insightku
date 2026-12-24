@@ -29,6 +29,16 @@ object Anggaran {
         return sisa / (jumlahHari - tanggal + 1) / 1000 * 1000
     }
 
+    /**
+     * Sisa jatah hari ini: jatah yang dihitung di awal hari, dikurangi yang sudah dibelanjakan hari ini. Negatif bila sudah lewat.
+     * Dipakai di Beranda dan Catat supaya angkanya sama.
+     *
+     * @param terpakai seluruh pengeluaran bulan ini, termasuk [hariIni]
+     * @return null bila batas belum diatur atau sudah habis sebelum hari ini
+     */
+    fun sisaHariIni(batas: Long, terpakai: Long, hariIni: Long, tanggal: Int, jumlahHari: Int): Long? =
+        sisaPerHari(batas, terpakai - hariIni, 0, tanggal, jumlahHari)?.minus(hariIni)
+
     /** Rata-rata pengeluaran, dibulatkan turun ke ribuan kecuali yang kecil. Dipakai di Beranda dan Laporan supaya angkanya sama. */
     fun rataPerHari(terpakai: Long, hari: Int): Long = (terpakai / hari).let { if (it >= 10_000) it / 1000 * 1000 else it }
 

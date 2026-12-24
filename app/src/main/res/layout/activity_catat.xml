@@ -151,16 +151,6 @@
                 android:textColor="?attr/colorOnSecondaryContainer"
                 android:textSize="16sp" />
         </LinearLayout>
-
-        <View
-            android:layout_width="30dp"
-            android:layout_height="4dp"
-            android:layout_gravity="center_horizontal"
-            android:layout_marginTop="12dp"
-            android:alpha="0.4"
-            android:background="@drawable/b_100"
-            android:backgroundTint="?attr/colorOnSurfaceVariant"
-            android:importantForAccessibility="no" />
     </LinearLayout>
 
     <LinearLayout
@@ -338,9 +328,9 @@
                     android:layout_height="match_parent"
                     android:layout_margin="4dp"
                     android:background="@drawable/b_100"
-                    android:backgroundTint="?attr/colorPrimaryContainer"
+                    android:backgroundTint="?attr/colorPrimary"
                     app:srcCompat="@drawable/i_centang"
-                    app:tint="?attr/colorOnPrimaryContainer"
+                    app:tint="?attr/colorOnPrimary"
                     android:contentDescription="@string/save" />
             </FrameLayout>
         </LinearLayout>

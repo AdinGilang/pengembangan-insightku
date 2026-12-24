@@ -30,6 +30,7 @@ import com.dicoding.myinsight.tampilan.hindariSistem
 import com.dicoding.myinsight.tampilan.timbul
 import com.dicoding.myinsight.tampilan.warna
 import java.util.Calendar
+import kotlin.math.abs
 
 class BerandaFragment : LayarFragment() {
     private var _binding: FragmentBerandaBinding? = null
@@ -38,7 +39,7 @@ class BerandaFragment : LayarFragment() {
     /** Yang sedang tampil, supaya tidak disusun ulang bila tidak ada yang berubah. */
     private var tampak: Pair<Data, Int>? = null
 
-    private data class Data(val anggaran: List<Posisi>, val terpakai: Long, val terakhir: List<BarisTransaksi>)
+    private data class Data(val anggaran: List<Posisi>, val terpakai: Long, val hariIni: Long, val terakhir: List<BarisTransaksi>)
 
     override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View {
         _binding = FragmentBerandaBinding.inflate(inflater, container, false)
@@ -74,7 +75,10 @@ class BerandaFragment : LayarFragment() {
         val konteks = requireContext().applicationContext
         muat({ db ->
             BatasBulanan.siapkan(konteks, db, bulan)
-            Data(db.daftarAnggaran(bulan), db.jumlah(pengeluaran = true, rentang = bulan), db.daftarTransaksi(batas = 5))
+            Data(
+                db.daftarAnggaran(bulan), db.jumlah(pengeluaran = true, rentang = bulan),
+                db.jumlah(pengeluaran = true, rentang = Rentang.hari(kini)), db.daftarTransaksi(batas = 5)
+            )
         }) { tampil(it, kini) }
     }
 
@@ -88,18 +92,19 @@ class BerandaFragment : LayarFragment() {
         val total = data.anggaran.firstOrNull { it.kategori == null }
 
         binding.bulan.text = Waktu.bulan(kini.time)
-        val perHari = total?.let { Anggaran.sisaPerHari(it.batas, it.terpakai, 0, tanggal, jumlahHari) }
+        val jatah = total?.takeIf { it.sisa > 0 }?.let { Anggaran.sisaHariIni(it.batas, it.terpakai, data.hariIni, tanggal, jumlahHari) }
         binding.pilLabel.setText(
             when {
                 total == null -> R.string.average_this_month
-                perHari == null -> R.string.budget_used_up
-                else -> R.string.per_day_left
+                jatah == null -> R.string.budget_used_up
+                jatah < 0 -> R.string.today_over
+                else -> R.string.today_left
             }
         )
         binding.pilNilai.text = when {
             total == null -> Rupiah.format(Anggaran.rataPerHari(data.terpakai, tanggal))
-            perHari == null -> ""
-            else -> Rupiah.format(perHari)
+            jatah == null -> ""
+            else -> Rupiah.format(abs(jatah))
         }
 
         tampilkanPemakaian(data.terpakai, total)

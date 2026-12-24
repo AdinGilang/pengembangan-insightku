@@ -252,9 +252,20 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="8dp"
                     android:textAppearance="@style/T.Tebal"
                     android:text="@string/by_category" />
+
+                <TextView
+                    android:id="@+id/total"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:layout_marginBottom="8dp"
+                    android:gravity="center_vertical"
+                    android:textAppearance="@style/T.Nominal"
+                    android:maxLines="1"
+                    app:autoSizeTextType="uniform"
+                    app:autoSizeMinTextSize="14dp"
+                    app:autoSizeMaxTextSize="28sp" />
 
                 <com.dicoding.myinsight.tampilan.DonatView
                     android:id="@+id/donat"

@@ -43,6 +43,11 @@ class Pengaturan(context: Context) {
         get() = isi.getString("bulan_laju", "").orEmpty()
         set(nilai) = isi.edit().putString("bulan_laju", nilai).apply()
 
+    /** Waktu cadangan terakhir berhasil dibuat, atau kosong. */
+    var cadanganTerakhir: String
+        get() = isi.getString("cadangan_terakhir", "").orEmpty()
+        set(nilai) = isi.edit().putString("cadangan_terakhir", nilai).apply()
+
     companion object {
         const val TERANG = 0
         const val GELAP = 1

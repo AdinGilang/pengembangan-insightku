@@ -9,7 +9,8 @@
     <string name="settings">Pengaturan</string>
     <string name="add_transaction">Catat transaksi</string>
 
-    <string name="per_day_left">Sisa per hari</string>
+    <string name="today_left">Sisa hari ini</string>
+    <string name="today_over">Lewat hari ini</string>
     <string name="budget_used_up">Batas bulan ini habis</string>
     <string name="average_this_month">Rata-rata per hari</string>
     <string name="alerts_none">Lihat anggaran, tidak ada peringatan</string>
@@ -142,6 +143,27 @@
     <string name="glass_detail">Matikan bila ponsel terasa lambat.</string>
     <string name="glass_unsupported">Hanya untuk Android 12 ke atas.</string>
     <string name="data">Data</string>
+    <string name="backup">Cadangkan catatan</string>
+    <string name="backup_detail">Menyimpan semua transaksi dan batas ke satu berkas. Berkasnya tidak bersandi.</string>
+    <string name="backup_last">Terakhir dicadangkan %1$s. Berkasnya tidak bersandi.</string>
+    <string name="backup_empty">Belum ada catatan untuk dicadangkan</string>
+    <string name="backup_done">Cadangan tersimpan, berisi %1$d transaksi dan %2$d batas</string>
+    <string name="backup_failed">Cadangan gagal disimpan. Coba folder lain.</string>
+    <string name="restore">Pulihkan catatan</string>
+    <string name="restore_detail">Memasukkan isi berkas cadangan ke ponsel ini</string>
+    <string name="restore_reading">Membaca cadangan…</string>
+    <string name="restore_title">Cadangan %1$s, %2$d transaksi</string>
+    <string name="restore_merge">Gabungkan</string>
+    <string name="restore_merge_detail">Menambah catatan yang belum ada di ponsel ini. Yang pernah Anda hapus bisa muncul lagi.</string>
+    <string name="restore_replace">Ganti semua</string>
+    <string name="restore_replace_detail">Menghapus %1$d transaksi di ponsel ini, lalu memakai isi cadangan.</string>
+    <string name="restore_done">%1$d transaksi dan %2$d batas dipulihkan</string>
+    <string name="restore_none">Semua isi cadangan sudah ada di ponsel ini</string>
+    <string name="restore_undone">Catatan sebelumnya dikembalikan</string>
+    <string name="restore_failed">Pemulihan gagal. Catatan di ponsel ini tidak berubah.</string>
+    <string name="restore_wrong_file">Ini bukan berkas cadangan InsightKu, atau berkasnya rusak.</string>
+    <string name="restore_newer">Cadangan ini dari InsightKu yang lebih baru. Perbarui aplikasinya dulu.</string>
+    <string name="restore_unreadable">Berkas tidak bisa dibuka. Unduh dulu ke ponsel, lalu coba lagi.</string>
     <string name="export">Ekspor ke CSV</string>
     <string name="export_detail">Menyimpan semua transaksi ke berkas yang bisa dibuka di Excel</string>
     <string name="export_done">%1$d transaksi diekspor</string>

@@ -17,6 +17,11 @@ Aplikasi Android pencatat keuangan. Semua catatan disimpan di ponsel, tanpa akun
 - `pengingat/`: notifikasi anggaran.
 - `../pelatihan/` di akar proyek: skrip untuk melatih pembaca angka tulisan tangan.
 
+## Cadangan
+
+Pengaturan > Cadangkan catatan menyimpan transaksi dan batas ke berkas JSON (`data/Cadangan.kt`). Berkasnya tidak dienkripsi.
+Saat dipulihkan, isinya bisa digabung dengan catatan di ponsel atau menggantikannya, dan bisa diurungkan.
+
 ## Pindai struk
 
 Semua dibaca di ponsel, foto tidak dikirim ke mana pun.

@@ -152,6 +152,7 @@ class LaporanFragment : LayarFragment() {
         }
         binding.banyak.text = Rupiah.angka(d.kepadatan.first.toLong())
         binding.rata.text = Rupiah.format(Anggaran.rataPerHari(total, hariBerjalan))
+        binding.total.text = Rupiah.format(total)
         binding.donat.atur(d.perKategori.map { it.jumlah to Rupa.warna(it.id) })
 
         val persen = Persen.bagi(d.perKategori.map { it.jumlah })

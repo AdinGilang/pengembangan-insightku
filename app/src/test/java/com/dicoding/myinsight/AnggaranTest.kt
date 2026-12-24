@@ -75,6 +75,15 @@ class AnggaranTest {
     }
 
     @Test
+    fun sisaHariIni() {
+        // Jatah hari ini 74.000 karena sebelum hari ini baru terpakai 2.403.000, lalu sudah dipakai 53.000.
+        assertEquals(21_000L, Anggaran.sisaHariIni(batas, 2_456_000, 53_000, 24, 31))
+        assertEquals(-26_000L, Anggaran.sisaHariIni(batas, 2_503_000, 100_000, 24, 31))
+        assertEquals(68_000L, Anggaran.sisaHariIni(batas, 2_456_000, 0, 24, 31))
+        assertNull(Anggaran.sisaHariIni(batas, 3_050_000, 50_000, 24, 31))
+    }
+
+    @Test
     fun rataPerHari() {
         assertEquals(102_000L, Anggaran.rataPerHari(2_456_000, 24))
         assertEquals(9_333L, Anggaran.rataPerHari(28_000, 3))

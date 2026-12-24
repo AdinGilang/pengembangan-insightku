@@ -11,8 +11,8 @@ android {
         applicationId = "com.dicoding.myinsight"
         minSdk = 24
         targetSdk = 35
-        versionCode = 5
-        versionName = "2.0-dev5"
+        versionCode = 6
+        versionName = "2.0-dev6"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

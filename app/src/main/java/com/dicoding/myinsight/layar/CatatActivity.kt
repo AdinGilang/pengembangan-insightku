@@ -131,11 +131,11 @@ class CatatActivity : AppCompatActivity() {
                 val total = db.daftarAnggaran(bulan).firstOrNull { it.kategori == null }
                 val hariIni = db.jumlah(pengeluaran = true, rentang = Rentang.hari(kini))
                 val jatah = total?.let {
-                    Anggaran.sisaPerHari(
-                        it.batas, it.terpakai - hariIni, 0,
+                    Anggaran.sisaHariIni(
+                        it.batas, it.terpakai, hariIni,
                         kini.get(Calendar.DAY_OF_MONTH), kini.getActualMaximum(Calendar.DAY_OF_MONTH)
                     )
-                }?.minus(hariIni)
+                }
                 val transaksi = if (id == BARU) null else db.getTransaction(id)
                 Triple(transaksi, jatah, transaksi?.let { db.kategori(it.category)?.nama })
             }
