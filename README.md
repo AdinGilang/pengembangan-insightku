@@ -2,6 +2,29 @@
 
 Aplikasi Android pencatat keuangan. Semua catatan disimpan di ponsel, tanpa akun dan tanpa server.
 
+## Pembaruan
+
+### 2.0-dev6
+- Cadangkan dan pulihkan catatan lewat satu berkas: bisa digabung, mengganti semua, dan diurungkan.
+- Sisa hari ini di Beranda dan Catat memakai perhitungan yang sama.
+- Laporan menampilkan total bulan di atas grafik.
+- Tombol Simpan lebih menonjol, dan garis pegangan di layar Catat dihapus.
+
+### 2.0-dev5
+- Membaca nominal tulisan tangan di nota dengan model sendiri yang berjalan di ponsel.
+- Menawarkan dua nominal bila hasil bacanya meragukan.
+- Animasi saat berpindah tab.
+- Semua tombol yang bisa diketuk terlihat timbul.
+- Ikon kategori di pengaturan batas anggaran.
+- Huruf judul dirapikan, termasuk nama bulan yang sebelumnya gepeng.
+- Perbaikan: mengetik cepat di kotak batas tidak lagi menghilangkan angka.
+
+### 2.0-dev4 dan sebelumnya
+- Tampilan baru dengan mode terang dan gelap.
+- Pindai struk dari kamera atau galeri.
+- Beberapa struk bisa dipilih sekaligus, dan hasilnya dijumlahkan.
+- Struk yang miring, difoto dari samping, atau melengkung diluruskan sebelum dibaca.
+
 ## Menjalankan
 
 1. Buka folder ini di Android Studio, lalu tunggu Gradle Sync selesai. Sync pertama butuh internet.

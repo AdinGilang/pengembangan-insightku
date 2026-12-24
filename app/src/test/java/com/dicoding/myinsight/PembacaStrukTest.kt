@@ -88,7 +88,7 @@ class PembacaStrukTest {
         assertEquals(60_000L, baca("TOTAL Rp. 60-000").total)
     }
 
-    /** Letak dan tulisannya persis seperti yang dibaca ML Kit dari nota bengkel sungguhan. Angka totalnya tidak terbaca. */
+    /** Letak dan tulisannya meniru hasil baca ML Kit pada nota bengkel bertabel. Nama dan nomornya karangan. Angka totalnya tidak terbaca. */
     @Test
     fun notaBertabelDijumlahkanDariKolom() {
         val kata = listOf(
