@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/akar"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dicoding.myinsight.tampilan.LapisanIsi
+        android:id="@+id/isi"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/wadah"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.dicoding.myinsight.tampilan.LapisanIsi>
+
+    <LinearLayout
+        android:id="@+id/bilah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:clipToPadding="false"
+        android:clipChildren="false"
+        android:baselineAligned="false"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="16dp">
+
+        <com.dicoding.myinsight.tampilan.KacaLayout
+            android:id="@+id/kaca"
+            android:layout_width="0dp"
+            android:layout_height="66dp"
+            android:layout_weight="1"
+            android:elevation="8dp">
+
+            <!-- Penanda menu yang terbuka. Selebar satu menu, lalu digeser. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="5dp"
+                android:weightSum="4">
+
+                <View
+                    android:id="@+id/tanda"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/b_28"
+                    android:backgroundTint="?attr/kacaTanda" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/menu"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="5dp"
+                android:baselineAligned="false" />
+        </com.dicoding.myinsight.tampilan.KacaLayout>
+
+        <ImageButton
+            android:id="@+id/tambah"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/b_100"
+            android:backgroundTint="?attr/colorPrimary"
+            android:elevation="8dp"
+            android:padding="18dp"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/i_tambah"
+            app:tint="?attr/colorOnPrimary"
+            android:contentDescription="@string/add_transaction" />
+    </LinearLayout>
+</FrameLayout>

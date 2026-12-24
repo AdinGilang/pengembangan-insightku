@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <ImageView
+        android:id="@+id/ikon"
+        style="@style/W.Lencana"
+        android:layout_marginTop="1dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="14dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/nama"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:textAppearance="@style/T.Tebal"
+            tools:text="Makan" />
+
+        <TextView
+            android:id="@+id/jumlah"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:fontFeatureSettings="tnum"
+            android:textAppearance="@style/T.Kecil"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp"
+            tools:text="Rp1.020.000 dari Rp1.200.000" />
+
+        <com.dicoding.myinsight.tampilan.BilahView
+            android:id="@+id/pakai"
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="7dp" />
+
+        <TextView
+            android:id="@+id/keterangan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/T.Kecil"
+            tools:text="Hampir habis, sisa Rp180.000" />
+    </LinearLayout>
+</LinearLayout>

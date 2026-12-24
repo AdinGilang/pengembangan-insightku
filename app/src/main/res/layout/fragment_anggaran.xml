@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/gulir"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/kolom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="112dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/T.Judul"
+                android:maxLines="1"
+                android:accessibilityHeading="true"
+                android:text="@string/budget" />
+
+            <ImageButton
+                android:id="@+id/ubah"
+                style="@style/W.TombolBulat"
+                app:srcCompat="@drawable/i_ubah"
+                android:contentDescription="@string/edit_limits" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/kartu_total"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:background="@drawable/b_28"
+            android:backgroundTint="?attr/colorSurfaceInverse"
+            android:paddingStart="20dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/total_nilai"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:textAppearance="@style/T.Nominal"
+                    android:textColor="?attr/colorOnSurfaceInverse" />
+
+                <TextView
+                    android:id="@+id/total_ket"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/T"
+                    android:textColor="?attr/colorOnSurfaceInverse" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/total_maju"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                app:srcCompat="@drawable/i_maju"
+                app:tint="?attr/colorOnSurfaceInverse"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/kartu_usulan"
+            style="@style/W.Kartu"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/usulan"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:textAppearance="@style/T.Tebal" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textAppearance="@style/T.Kecil"
+                android:text="@string/suggest_limit_basis" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/pakai_usulan"
+                style="@style/W.Tombol.Utama"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/use_limit" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/daftar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/tambah_batas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:minHeight="64dp"
+            android:gravity="center_vertical"
+            android:drawablePadding="14dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:textAppearance="@style/T.Tebal"
+            app:drawableStartCompat="@drawable/i_tambah"
+            app:drawableTint="?attr/colorPrimary"
+            android:text="@string/category_limits_none"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/baris_ingat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:minHeight="64dp"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/T.Tebal"
+                    android:text="@string/remind_me" />
+
+                <TextView
+                    android:id="@+id/ingat_ket"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:textAppearance="@style/T.Kecil"
+                    android:text="@string/remind_detail" />
+            </LinearLayout>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/ingatkan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:focusable="false"
+                android:importantForAccessibility="no"
+                app:trackDecorationTint="@color/tepi_saklar" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

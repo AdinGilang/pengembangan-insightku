@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.InsightKu" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Hanya untuk dialog, tombol, dan pesan bawaan Material. fontFamily di tema akan menimpa huruf semua layar. -->
+        <item name="textAppearanceHeadlineSmall">@style/T.Material.Judul</item>
+        <item name="textAppearanceBodyLarge">@style/T.Material.Besar</item>
+        <item name="textAppearanceBodyMedium">@style/T.Material.Isi</item>
+        <item name="textAppearanceLabelLarge">@style/T.Material.Tombol</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+        <item name="textAllCaps">false</item>
+        <item name="snackbarStyle">@style/W.Kabar</item>
+        <item name="snackbarButtonStyle">@style/W.Tombol.Kabar</item>
+        <item name="materialAlertDialogTheme">@style/Dialog.InsightKu</item>
+        <item name="materialCalendarTheme">@style/Kalender.InsightKu</item>
+    </style>
+
+    <style name="Theme.InsightKu.Ungu">
+        <item name="colorPrimary">@color/u_primary</item>
+        <item name="colorPrimaryInverse">@color/u_primary_c</item>
+        <item name="colorOnPrimary">@color/u_on_primary</item>
+        <item name="colorPrimaryContainer">@color/u_primary_c</item>
+        <item name="colorOnPrimaryContainer">@color/u_on_primary_c</item>
+        <item name="colorSecondary">@color/u_secondary</item>
+        <item name="colorOnSecondary">@color/u_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/u_secondary_c</item>
+        <item name="colorOnSecondaryContainer">@color/u_on_secondary_c</item>
+        <item name="colorTertiary">@color/u_tertiary</item>
+        <item name="colorOnTertiary">@color/u_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/u_tertiary_c</item>
+        <item name="colorOnTertiaryContainer">@color/u_on_tertiary_c</item>
+        <item name="colorError">@color/u_error</item>
+        <item name="colorOnError">@color/u_on_error</item>
+        <item name="colorErrorContainer">@color/u_error_c</item>
+        <item name="colorOnErrorContainer">@color/u_on_error_c</item>
+        <item name="android:colorBackground">@color/u_surface</item>
+        <item name="colorOnBackground">@color/u_on_surface</item>
+        <item name="colorSurface">@color/u_surface</item>
+        <item name="colorOnSurface">@color/u_on_surface</item>
+        <item name="colorSurfaceVariant">@color/u_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/u_on_surface_variant</item>
+        <item name="colorOutline">@color/u_outline</item>
+        <item name="colorOutlineVariant">@color/u_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/u_c_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/u_c_low</item>
+        <item name="colorSurfaceContainer">@color/u_c</item>
+        <item name="colorSurfaceContainerHigh">@color/u_c_high</item>
+        <item name="colorSurfaceContainerHighest">@color/u_c_highest</item>
+        <item name="colorSurfaceInverse">@color/u_inverse</item>
+        <item name="colorOnSurfaceInverse">@color/u_on_inverse</item>
+        <item name="kacaLapis">@color/u_kaca</item>
+        <item name="kacaTanda">@color/u_tanda</item>
+        <item name="permukaanTimbul">@color/u_timbul</item>
+    </style>
+
+    <style name="Theme.InsightKu.Hijau">
+        <item name="colorPrimary">@color/h_primary</item>
+        <item name="colorPrimaryInverse">@color/h_primary_c</item>
+        <item name="colorOnPrimary">@color/h_on_primary</item>
+        <item name="colorPrimaryContainer">@color/h_primary_c</item>
+        <item name="colorOnPrimaryContainer">@color/h_on_primary_c</item>
+        <item name="colorSecondary">@color/h_secondary</item>
+        <item name="colorOnSecondary">@color/h_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/h_secondary_c</item>
+        <item name="colorOnSecondaryContainer">@color/h_on_secondary_c</item>
+        <item name="colorTertiary">@color/h_tertiary</item>
+        <item name="colorOnTertiary">@color/h_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/h_tertiary_c</item>
+        <item name="colorOnTertiaryContainer">@color/h_on_tertiary_c</item>
+        <item name="colorError">@color/h_error</item>
+        <item name="colorOnError">@color/h_on_error</item>
+        <item name="colorErrorContainer">@color/h_error_c</item>
+        <item name="colorOnErrorContainer">@color/h_on_error_c</item>
+        <item name="android:colorBackground">@color/h_surface</item>
+        <item name="colorOnBackground">@color/h_on_surface</item>
+        <item name="colorSurface">@color/h_surface</item>
+        <item name="colorOnSurface">@color/h_on_surface</item>
+        <item name="colorSurfaceVariant">@color/h_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/h_on_surface_variant</item>
+        <item name="colorOutline">@color/h_outline</item>
+        <item name="colorOutlineVariant">@color/h_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/h_c_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/h_c_low</item>
+        <item name="colorSurfaceContainer">@color/h_c</item>
+        <item name="colorSurfaceContainerHigh">@color/h_c_high</item>
+        <item name="colorSurfaceContainerHighest">@color/h_c_highest</item>
+        <item name="colorSurfaceInverse">@color/h_inverse</item>
+        <item name="colorOnSurfaceInverse">@color/h_on_inverse</item>
+        <item name="kacaLapis">@color/h_kaca</item>
+        <item name="kacaTanda">@color/h_tanda</item>
+        <item name="permukaanTimbul">@color/h_timbul</item>
+    </style>
+</resources>

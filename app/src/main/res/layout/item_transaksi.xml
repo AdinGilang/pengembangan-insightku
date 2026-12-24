@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="64dp"
+    android:gravity="center_vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp">
+
+    <ImageView
+        android:id="@+id/ikon"
+        style="@style/W.Lencana" />
+
+    <LinearLayout
+        android:id="@+id/badan"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="14dp"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:id="@+id/tulisan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/nama"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:textAppearance="@style/T.Tebal"
+                android:maxLines="1"
+                android:ellipsize="end"
+                tools:text="Makan siang" />
+
+            <TextView
+                android:id="@+id/keterangan"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:textAppearance="@style/T.Kecil"
+                tools:text="Makan, 12.20" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/nilai"
+            android:fontFeatureSettings="tnum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/T.Tebal"
+            android:maxLines="1"
+            tools:text="-Rp28.000" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ukuran, tebal, dan lebar huruf mengikuti Minus. Satu tempat untuk semua layar. -->
+<resources>
+    <style name="T" parent="">
+        <item name="android:fontFamily">@font/teks</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="T.Judul">
+        <item name="android:fontFamily">@font/rapat_tebal</item>
+        <item name="android:textSize">30sp</item>
+    </style>
+    <style name="T.Bagian">
+        <item name="android:fontFamily">@font/rapat_tebal</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+    <style name="T.Nominal">
+        <item name="android:fontFamily">@font/rapat_tebal</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="T.Pil">
+        <item name="android:fontFamily">@font/rapat_tebal</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">?attr/colorOnPrimaryContainer</item>
+    </style>
+    <!-- Nama, judul kecil, dan nominal di baris -->
+    <style name="T.Tebal">
+        <item name="android:fontFamily">@font/rapat_tebal</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="T.Kecil">
+        <item name="android:fontFamily">@font/rapat</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="T.Material.Judul" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/rapat_tebal</item>
+        <item name="android:fontFamily">@font/rapat_tebal</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="T.Material.Besar" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/teks</item>
+        <item name="android:fontFamily">@font/teks</item>
+    </style>
+    <style name="T.Material.Isi" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/teks</item>
+        <item name="android:fontFamily">@font/teks</item>
+    </style>
+    <style name="T.Material.Tombol" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/rapat_tebal</item>
+        <item name="android:fontFamily">@font/rapat_tebal</item>
+    </style>
+
+    <style name="W" parent="" />
+    <style name="W.Kabar" parent="Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/Bentuk.Kabar</item>
+        <item name="android:layout_margin">16dp</item>
+    </style>
+    <style name="Bentuk.Kabar" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="W.Lencana">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:background">@drawable/b_100</item>
+        <item name="android:scaleType">center</item>
+        <item name="tint">@color/ikon_kategori</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <!-- Tombol bawaan Material, dibuat timbul seperti View.timbul() di Timbul.kt -->
+    <style name="W.Tombol" parent="Widget.Material3.Button">
+        <item name="backgroundTint">?attr/permukaanTimbul</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:insetTop">2dp</item>
+        <item name="android:insetBottom">2dp</item>
+        <item name="android:minWidth">64dp</item>
+        <item name="android:paddingLeft">18dp</item>
+        <item name="android:paddingRight">18dp</item>
+        <item name="elevation">3dp</item>
+        <item name="android:stateListAnimator">@animator/timbul</item>
+        <item name="strokeColor">@color/tepi_tombol</item>
+        <item name="android:foreground">@drawable/fokus_tombol</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    <style name="W.Tombol.Utama">
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+    </style>
+    <style name="W.Tombol.Dialog">
+        <item name="android:layout_marginStart">6dp</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="W.Tombol.Dialog.Utama">
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+    </style>
+    <style name="W.Tombol.Dialog.Hapus">
+        <item name="android:layout_marginStart">0dp</item>
+        <item name="backgroundTint">?attr/colorErrorContainer</item>
+        <item name="android:textColor">?attr/colorOnErrorContainer</item>
+    </style>
+    <style name="W.Tombol.Dialog.Kalender">
+        <item name="android:insetBottom">8dp</item>
+        <item name="android:foreground">@null</item>
+    </style>
+    <style name="W.Tombol.Dialog.Utama.Kalender">
+        <item name="android:insetBottom">8dp</item>
+        <item name="android:foreground">@null</item>
+    </style>
+    <style name="W.Tombol.Kabar">
+        <item name="backgroundTint">?attr/colorPrimaryContainer</item>
+        <item name="android:textColor">?attr/colorOnPrimaryContainer</item>
+        <item name="android:layout_marginEnd">4dp</item>
+    </style>
+
+    <style name="Dialog.InsightKu" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="buttonBarPositiveButtonStyle">@style/W.Tombol.Dialog.Utama</item>
+        <item name="buttonBarNegativeButtonStyle">@style/W.Tombol.Dialog</item>
+        <item name="buttonBarNeutralButtonStyle">@style/W.Tombol.Dialog.Hapus</item>
+    </style>
+    <style name="Kalender.InsightKu" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="textAppearanceHeadlineLarge">@style/T.Material.Judul</item>
+        <item name="textAppearanceTitleSmall">@style/T.Material.Tombol</item>
+        <item name="buttonBarPositiveButtonStyle">@style/W.Tombol.Dialog.Utama.Kalender</item>
+        <item name="buttonBarNegativeButtonStyle">@style/W.Tombol.Dialog.Kalender</item>
+    </style>
+
+    <style name="W.TombolBulat">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/b_100</item>
+        <item name="android:backgroundTint">?attr/permukaanTimbul</item>
+        <item name="android:scaleType">center</item>
+        <item name="tint">?attr/colorOnSurface</item>
+    </style>
+    <style name="W.Angka">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:backgroundTint">?attr/permukaanTimbul</item>
+        <item name="android:fontFamily">@font/angka</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">36sp</item>
+    </style>
+    <style name="W.Angka.Operator">
+        <item name="android:backgroundTint">?attr/colorSecondaryContainer</item>
+        <item name="android:textColor">?attr/colorOnSecondaryContainer</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="W.Kartu">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">@drawable/b_28</item>
+        <item name="android:backgroundTint">?attr/colorSurfaceContainer</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+</resources>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/kolom"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textAppearance="@style/T.Judul"
+            android:maxLines="1"
+            android:accessibilityHeading="true"
+            android:text="@string/transactions" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/kotak_cari"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:focusable="false"
+        android:gravity="center_vertical"
+        android:importantForAccessibility="no"
+        android:paddingStart="18dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            app:srcCompat="@drawable/i_cari"
+            app:tint="?attr/colorOnSurface"
+            android:importantForAccessibility="no" />
+
+        <EditText
+            android:id="@+id/cari"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:background="@null"
+            android:textAppearance="@style/T"
+            android:textSize="16sp"
+            android:hint="@string/search_hint"
+            android:textColorHint="?attr/colorOnSurfaceVariant"
+            android:inputType="text"
+            android:imeOptions="actionSearch"
+            android:maxLines="1"
+            android:importantForAutofill="no" />
+
+        <ImageButton
+            android:id="@+id/bersihkan"
+            style="@style/W.TombolBulat"
+            android:layout_marginEnd="4dp"
+            android:backgroundTint="?attr/colorSecondaryContainer"
+            android:visibility="gone"
+            app:srcCompat="@drawable/i_tutup"
+            app:tint="?attr/colorOnSecondaryContainer"
+            android:contentDescription="@string/clear_search" />
+    </LinearLayout>
+
+    <com.dicoding.myinsight.tampilan.Segmen
+        android:id="@+id/saring"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginStart="-16dp"
+        android:layout_marginEnd="-16dp"
+        android:layout_marginTop="6dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/daftar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="112dp" />
+
+        <TextView
+            android:id="@+id/kosong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:gravity="center"
+            android:textAppearance="@style/T"
+            android:textSize="16sp"
+            android:padding="24dp"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

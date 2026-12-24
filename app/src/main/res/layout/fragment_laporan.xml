@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/gulir"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/kolom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="112dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/T.Judul"
+                android:maxLines="1"
+                android:accessibilityHeading="true"
+                android:text="@string/report" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/bulan"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:background="@drawable/b_100"
+                android:backgroundTint="?attr/permukaanTimbul"
+                android:minWidth="48dp"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textAllCaps="false"
+                android:fontFamily="@font/rapat_tebal"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="16sp"
+                android:accessibilityLiveRegion="polite" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/kosong"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:textAppearance="@style/T"
+            android:textSize="16sp"
+            android:layout_marginTop="48dp"
+            android:gravity="center"
+            android:padding="24dp"
+            android:text="@string/report_empty"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/isi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false">
+
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:minHeight="124dp"
+                    android:layout_weight="1">
+
+                    <com.dicoding.myinsight.tampilan.BukitView
+                        android:id="@+id/kecil_grafik"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="8dp"
+                        android:paddingTop="14dp"
+                        android:paddingBottom="12dp">
+
+                        <TextView
+                            android:id="@+id/kecil_nilai"
+                            android:layout_height="26sp"
+                            android:layout_width="match_parent"
+                            android:gravity="center_vertical"
+                            android:textAppearance="@style/T.Tebal"
+                            android:textSize="18sp"
+                            android:textColor="@color/kecil_teks"
+                            android:maxLines="1"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="18sp"
+                            app:autoSizeStepGranularity="1sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/T.Kecil"
+                            android:textColor="@color/kecil_teks"
+                            android:text="@string/smallest" />
+
+                        <TextView
+                            android:id="@+id/kecil_nama"
+                            android:layout_height="wrap_content"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="6dp"
+                            android:textAppearance="@style/T"
+                            android:textColor="@color/kecil_teks"
+                            android:maxLines="1"
+                            android:ellipsize="end" />
+                    </LinearLayout>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:minHeight="124dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp">
+
+                    <com.dicoding.myinsight.tampilan.BukitView
+                        android:id="@+id/besar_grafik"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="8dp"
+                        android:paddingTop="14dp"
+                        android:paddingBottom="12dp">
+
+                        <TextView
+                            android:id="@+id/besar_nilai"
+                            android:layout_height="26sp"
+                            android:layout_width="match_parent"
+                            android:gravity="center_vertical"
+                            android:textAppearance="@style/T.Tebal"
+                            android:textSize="18sp"
+                            android:textColor="@color/besar_teks"
+                            android:maxLines="1"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="18sp"
+                            app:autoSizeStepGranularity="1sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/T.Kecil"
+                            android:textColor="@color/besar_teks"
+                            android:text="@string/largest" />
+
+                        <TextView
+                            android:id="@+id/besar_nama"
+                            android:layout_height="wrap_content"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="6dp"
+                            android:textAppearance="@style/T"
+                            android:textColor="@color/besar_teks"
+                            android:maxLines="1"
+                            android:ellipsize="end" />
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:baselineAligned="false">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/b_28"
+                    android:backgroundTint="?attr/colorSurfaceContainer"
+                    android:padding="10dp">
+
+                    <TextView
+                        android:id="@+id/banyak"
+                        android:layout_width="match_parent"
+                        android:layout_height="26sp"
+                        android:gravity="center"
+                        android:textAppearance="@style/T.Tebal"
+                        android:maxLines="1"
+                        app:autoSizeTextType="uniform"
+                        app:autoSizeMinTextSize="9sp"
+                        app:autoSizeMaxTextSize="18sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:textAppearance="@style/T.Kecil"
+                        android:text="@string/transactions_lower" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/b_28"
+                    android:backgroundTint="?attr/colorSurfaceContainer"
+                    android:padding="10dp">
+
+                    <TextView
+                        android:id="@+id/rata"
+                        android:layout_width="match_parent"
+                        android:layout_height="26sp"
+                        android:gravity="center"
+                        android:textAppearance="@style/T.Tebal"
+                        android:maxLines="1"
+                        app:autoSizeTextType="uniform"
+                        app:autoSizeMinTextSize="9sp"
+                        app:autoSizeMaxTextSize="18sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:textAppearance="@style/T.Kecil"
+                        android:text="@string/average_per_day" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/W.Kartu"
+                android:gravity="center_horizontal">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:textAppearance="@style/T.Tebal"
+                    android:text="@string/by_category" />
+
+                <com.dicoding.myinsight.tampilan.DonatView
+                    android:id="@+id/donat"
+                    android:layout_width="172dp"
+                    android:layout_height="172dp"
+                    android:layout_marginTop="4dp"
+                    android:importantForAccessibility="no" />
+
+                <com.dicoding.myinsight.tampilan.Alir
+                    android:id="@+id/cip"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="16dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/kartu_perkiraan"
+                style="@style/W.Kartu"
+                android:backgroundTint="?attr/colorTertiaryContainer">
+
+                <TextView
+                    android:id="@+id/perkiraan"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:textAppearance="@style/T.Tebal"
+                    android:textSize="18sp"
+                    android:textColor="?attr/colorOnTertiaryContainer" />
+
+                <TextView
+                    android:id="@+id/perkiraan_ket"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/T"
+                    android:textColor="?attr/colorOnTertiaryContainer" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/saran"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

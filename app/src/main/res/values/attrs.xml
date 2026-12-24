@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lapisan warna di atas bilah kaca, dan penanda menu yang sedang dibuka -->
+    <attr name="kacaLapis" format="color" />
+    <attr name="kacaTanda" format="color" />
+    <!-- Permukaan benda yang bisa diketuk -->
+    <attr name="permukaanTimbul" format="color" />
+</resources>
